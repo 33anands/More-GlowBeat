@@ -1,7 +1,6 @@
 # More-GlowBeat
 
-Features:
-^^^^^^^^^
+FEATURES:
 - More in-game icons:
   - Emojis
   - Shapes
@@ -11,3 +10,17 @@ Features:
 
 - New backwards portal
   - The portal flips which direction the hopper is going
+
+
+DIRECTIONS:
+
+NOTE: This will not work on a school managed chrome profile/computer
+
+1. Download the More-GlowBeat zip file
+2. Unzip the zip file
+3. Go to Chrome
+4. Search for chrome://extensions/
+5. In the top right, turn on Developer mode
+6. Click "Load unpacked"
+7. Select the GlowBeat-Logo folder
+8. Go to cc-games.org, the extension should automatically work
