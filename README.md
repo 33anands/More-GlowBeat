@@ -1,6 +1,7 @@
 # More-GlowBeat
 
 Features:
+^^^^^^^^^
 - More in-game icons:
   - Emojis
   - Shapes
