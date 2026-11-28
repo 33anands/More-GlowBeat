@@ -1,2 +1,11 @@
 # More-GlowBeat
-More features for GlowBeat on cc-games.org!
+
+Features:
+- More in-game icons:
+  - Emojis
+  - Shapes
+  - Symbols
+  - Photos (Upload your own!)
+ 
+- New backwards portal
+  - The portal flips which direction the hopper is going
