@@ -1,4 +1,4 @@
-# More-GlowBeat
+# More GlowBeat
 
 FEATURES:
 - More in-game icons:
