@@ -16,7 +16,7 @@ DIRECTIONS:
 
 NOTE: This will not work on a school managed chrome profile/computer
 
-1. Download the More-GlowBeat zip file
+1. Download the More GlowBeat zip file
 2. Unzip the zip file
 3. Go to Chrome
 4. Search for chrome://extensions/
