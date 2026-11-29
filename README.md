@@ -11,7 +11,7 @@ FEATURES:
 - New backwards portal
   - The portal flips which direction the hopper is going
 
-- You can choose your own custom color for custom level blocks in addition to the already 16
+- You can choose your own new color for custom level blocks in addition to the already 16
 
 
 
